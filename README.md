@@ -12,15 +12,6 @@ M.Sc. in Biomedical Engineering (Co-directed: K. N. Toosi University of Technolo
 
 ---
 
-### 📄 Selected Publications
-- **Ocular Condition Prognosis in Keratoconus Patients after Corneal Ring Implantation Using Artificial Neural Networks** — *Heliyon (Elsevier, Q1)*, 2023 · [DOI](https://doi.org/10.1016/j.heliyon.2023.e19411)
-- **Novel Multimodal Atlas Template for Spatial Normalization of Whole-Brain Images of Newborns** — *IRBM (Elsevier, Q1)*, 2016 · [DOI](https://doi.org/10.1016/j.irbm.2016.06.001)
-- **Precise Spatial Normalization Through Novel Neonatal Brain MRI and CT Atlas Templates** — *IEEE ICCKE*, 2014 · [DOI](https://doi.org/10.1109/ICCKE.2014.6993454)
-
-*(Multiple additional manuscripts currently under revision at Heliyon, PLOS ONE, and Scientific Reports.)*
-
----
-
 ### 🛠️ Technical Stack
 - **Languages & ML:** Python, MATLAB (Simulink, Signal & Image Processing), C/C++, R, OpenCV, Deep Learning, Agentic AI
 - **Neuroimaging:** SPM, FSL, FreeSurfer, AFNI, fMRIPrep, ANTs, nilearn, MRIcron, EEGLAB, BrainVoyager, MITK, VTK, Neurodesk
